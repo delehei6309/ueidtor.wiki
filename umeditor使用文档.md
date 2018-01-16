@@ -8,56 +8,8 @@
    <script type="text/javascript" src="umeditor.min.js"></script>
    <script type="text/javascript" src="lang/zh-cn/zh-cn.js"></script>
 ```
-### 2、html使用
-```html
-   <div>
-       <script type="text/plain" id="myEditor" style="width:1000px;height:240px;">
-           <p>这里我可以写一些输入提示</p>
-       </script>
-   </div>
-```
-### 3、js
-```javascript
-   //实例化编辑器
-    var um = UM.getEditor('myEditor');
-```
-### 4、常用的方法
-1. 获得整个html的内容<br>
-   `um.getAllHtml();`
-2. 获得编辑器的内容<br>
-   `um.getContent();`
-3. 获得编辑器的带格式的纯文本内容<br>
-   `um.getPlainTxt();`
-
-4. 获得编辑器的纯文本内容<br>
-   `um.getContentTxt();`
-
-5. 设置编辑器的内容<br>
-   `um.setContent(content,isAppendTo);`<br>
-   注：isAppendTo为true是追加
-6. 设为不可编辑<br>
-   `um.setDisabled();`
-
-7. 允许编辑<br>
-   `um.setDisabled();`
-
-8. 判断编辑器里是否有内容<br>
-   `um.hasContents();`
-
-9. 删除编辑器<br>
-   `um.destroy();`
-10. 隐藏编辑器<br>
-   `um.setHide()`
-11. 显示编辑器<br>
-   `um.setShow()`
-12. 设置编辑器的高度<br>
-   `um.setHeight(height)`
-13. 设置编辑器的宽度<br>
-   `um.setWidth(width)`
-14. 删除编辑器<br>
-   `um.destroy()`
-### 5、config 配置
-菜单配置
+### 2、config 配置
+基本配置
 ```javascript
    UMEDITOR_HOME_URL : URL,//为编辑器实例添加一个路径，这个不能被注释
    //图片上传配置区
@@ -72,3 +24,49 @@
         '| horizontal print preview fullscreen', 'drafts', 'formula'
    ]
 ```
+### 3、html使用
+```html
+   <div>
+       <script type="text/plain" id="myEditor" style="width:1000px;height:240px;">
+           <p>这里我可以写一些输入提示</p>
+       </script>
+   </div>
+```
+### 4、js创建编辑器
+```javascript
+   //实例化编辑器
+    var um = UM.getEditor('myEditor');
+```
+### 5、常用的方法
+1. 获得整个html的内容<br>
+   `um.getAllHtml();`
+2. **获得编辑器的内容**<br>
+   **`um.getContent();`**
+3. 获得编辑器的带格式的纯文本内容<br>
+   `um.getPlainTxt();`
+
+4. **获得编辑器的纯文本内容**<br>
+   **`um.getContentTxt();`**
+
+5. **设置编辑器的内容**<br>
+   **`um.setContent(content,isAppendTo);`**<br>
+   注：isAppendTo为true是追加
+6. 设为不可编辑<br>
+   `um.setDisabled();`
+
+7. 允许编辑<br>
+   `um.setDisabled();`
+
+8. 判断编辑器里是否有内容<br>
+   `um.hasContents();`
+
+9. 隐藏编辑器<br>
+   `um.setHide();`
+10. 显示编辑器<br>
+   `um.setShow();`
+11. 设置编辑器的高度<br>
+   `um.setHeight(height);`
+12. 设置编辑器的宽度<br>
+   `um.setWidth(width);`
+13. **删除编辑器**<br>
+   **`um.destroy();`**
